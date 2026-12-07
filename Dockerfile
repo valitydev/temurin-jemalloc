@@ -1,4 +1,4 @@
-FROM eclipse-temurin:25-jdk-noble
+FROM eclipse-temurin:25-jre-noble
 
 RUN apt-get update && apt-get install -y git &&  \
     apt-get install -y autoconf &&  \
